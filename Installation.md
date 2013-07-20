@@ -4,4 +4,4 @@ Open the MODX manager and go to the **System/Package Management** and search for
 
 Install the package.
 
-Go to the **System/System Settings**, filter by **GitPackageManagement** namespace and set value for **gitpackagemanagement.packages_dir** setting.
+Go to the **System/System Settings**, filter by **GitPackageManagement** namespace and set value for **Packages directory** setting.
