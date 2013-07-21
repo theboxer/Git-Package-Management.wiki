@@ -2,6 +2,8 @@ Before you can install a new component, you will need to create a simple config 
 
 In the **_build** folder create new file and name it **config.json** and open it.
 
+All sections except the general are optional.
+
 # General part
 Start with creating an empty JSON and add some general info about the component.
 #### Available properties:
@@ -272,5 +274,160 @@ Here you can specify all system settings that you need for your component. Note 
             ,"value": "it works"
         }]
     }
+}
+```
+
+# Database part
+Define table's prefix and tables here
+
+**Wrapper:** database
+```json
+{
+    "database":{}
+}
+```
+
+#### Available properties:
+* **prefix** (optional, default: modx_) - Prefix for tables
+* **tables** (required) - Array of object class names
+
+#### Example
+```json
+{
+    "database":{
+        "tables": ["PackageItem"]
+        ,"prefix": "modx_"
+    }
+}
+```
+
+# Extension package part
+Define extension package here. If you don't need to specify **serviceName** and **serviceClass**, but you need to register extension package, leave the **extensionPackage** object empty.
+
+**Wrapper:** database
+```json
+{
+    "extensionPackage":{}
+}
+```
+
+#### Available properties:
+* **serviceName** (required both, or optional both) - Service's name
+* **serviceClass** (required both, or optional both) - Service's class
+
+#### Example
+```json
+{
+    "extensionPackage":{
+        "serviceName": "package"
+        ,"serviceClass": "Package"
+    }
+}
+```
+
+# Full config example
+```json
+{
+    "name": "Package"
+    ,"lowCaseName": "package"
+    ,"description": "Package description"
+    ,"author": "Author name"
+    ,"version": "1.0.0"
+    ,"package":{
+        "actions": [{
+            "id": 1
+            ,"controller": "index"
+            ,"hasLayout": 1
+            ,"langTopics": "package:default"
+            ,"assets": ""
+        }]
+        ,"menus": [{
+            "text": "package"
+            ,"description": "package.menu_desc"
+            ,"action": 1
+            ,"parent": "components"
+            ,"icon": ""
+            ,"menuIndex": 0
+            ,"params": ""
+            ,"handler": ""
+        }]
+        ,"elements": {
+            "plugins": [{
+                "name": "PackagePlugin"
+                ,"file": "packageplugin.plugin.php"
+                ,"events": ["OnPageNotFound"]
+            }]
+            ,"snippets": [{
+                "name": "PackageSnippet"
+                ,"file": "packagesnippet.snippet.php"
+            }]
+            ,"chunks": [{
+                "name": "PackageChunk"
+                ,"file": "packagechunk.chunk.tpl"
+            }]
+            ,"templates": [{
+                "name": "PackageTemplate"
+                ,"file": "packagetemplate.template.tpl"
+            }]
+        }
+        ,"systemSettings": [{
+            "key": "test_key"
+            ,"type": "textfield"
+            ,"area": "default"
+            ,"value": "it works"
+        }]
+    }
+    ,"database": {
+        "tables": ["PackageItem"]
+        ,"prefix": "modx_"
+    }
+    ,"extensionPackage": {
+        "serviceName": "package"
+        ,"serviceClass": "Package"
+    }
+}
+```
+
+# Minimal config example
+```json
+{
+    "name": "Package"
+    ,"lowCaseName": "package"
+    ,"description": "Package description"
+    ,"author": "Author name"
+    ,"version": "1.0.0"
+    ,"package":{
+        "actions": [{
+            "id": 1
+            ,"controller": "index"
+        }]
+        ,"menus": [{
+            "text": "package"
+            ,"action": 1
+        }]
+        ,"elements": {
+            "plugins": [{
+                "name": "PackagePlugin"
+                ,"events": ["OnPageNotFound"]
+            }]
+            ,"snippets": [{
+                "name": "PackageSnippet"
+            }]
+            ,"chunks": [{
+                "name": "PackageChunk"
+            }]
+            ,"templates": [{
+                "name": "PackageTemplate"
+            }]
+        }
+        ,"systemSettings": [{
+            "key": "test_key"
+            ,"value": "it works"
+        }]
+    }
+    ,"database": {
+        "tables": ["PackageItem"]
+    }
+    ,"extensionPackage": {}
 }
 ```
