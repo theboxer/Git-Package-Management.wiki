@@ -1,4 +1,17 @@
 * [[Home]]
 * [[Installation]]
-* [[Creating-the-config]]
+* [Creating the config](./Creating-the-config)
     * [General part](./Creating-the-config#general-part)
+    * [Package part](./Creating-the-config#package-part)
+        * [Actions](./Creating-the-config#actions)
+        * [Menus](./Creating-the-config#menus)
+        * [Elements](./Creating-the-config#elements)
+            * [Chunks](./Creating-the-config#chunks)
+            * [Snippets](./Creating-the-config#snippets)
+            * [Templates](./Creating-the-config#templates)
+            * [Plugins](./Creating-the-config#plugins)
+        * [System settings](./Creating-the-config#system-settings)
+    * [Database part](./Creating-the-config#database-part)
+    * [Extension package part](./Creating-the-config#extension-package-part)
+    * [Full config example](./Creating-the-config#full-config-example)
+    * [Minimal config example](./Creating-the-config#minimal-config-example)
