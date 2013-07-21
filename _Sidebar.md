@@ -14,4 +14,4 @@
     * [Database part](/wiki/Creating-the-config#database-part)
     * [Extension package part](/wiki/Creating-the-config#extension-package-part)
     * [Full config example](/wiki/Creating-the-config#full-config-example)
-    * [Minimal config example](/wiki/Creating-the-config#minimal-config-example)
+    * [Minimal config example](Creating-the-config#minimal-config-example)
