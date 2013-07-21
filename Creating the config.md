@@ -1,8 +1,3 @@
-<script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js" type="text/javascript"></script>
-<script src="https://raw.github.com/webpop/jquery.pin/gh-pages/jquery.pin.min.js" type="text/javascript"></script>
-<script type="text/javascript">
-$("#wiki-rightbar").pin();
-</script>
 Before you can install a new component, you will need to create a simple config file.
 
 In the **_build** folder create new file and name it **config.json** and open it.
