@@ -4,14 +4,14 @@ In the **_build** folder create new file and name it **config.json** and open it
 
 # General part
 Start with creating an empty JSON and add some general info about the component.
-### Available properties:
+#### Available properties:
 * **name** (required) - Name of the component
 * **lowCaseName** (required) - Name of the component in lower case
 * **description** (optional, default: '') - Some piece of information about the component
 * **author** (required) - Probably your name / nickname or whatever you want
 * **version** (required) - Version of your component
 
-### Example
+#### Example
 ```json
 {
     "name": "Package"
@@ -28,45 +28,30 @@ In this part we will add some elements, system settings and menus.
 **Wrapper:** package
 ```json
 {
-    "name": "Package"
-    ,"lowCaseName": "package"
-    ,"description": "Package description"
-    ,"author": "Author name"
-    ,"version": "1.0.0"
-    ,"package":{
-    }
+    "package":{}
 }
 ```
 ## Actions
 **Wrapper:** actions (array)
+
 ```json
 {
-    "name": "Package"
-    ,"lowCaseName": "package"
-    ,"description": "Package description"
-    ,"author": "Author name"
-    ,"version": "1.0.0"
-    ,"package":{
+    "package":{
         "actions": []
     }
 }
 ```
-### Available properties:
+#### Available properties:
 * **id** (required) - Action ID, used only in config's scope
 * **controller** (required) - Controller's name (index in the most of cases)
 * **hasLayout** (optional, default: 1) - Include manager layout
 * **langTopics** (optional, default: $lowCaseName$:default) - Lexicon's lopic
 * **assets** (optional, default: '')
 
-### Example
+#### Example
 ```json
 {
-    "name": "Package"
-    ,"lowCaseName": "package"
-    ,"description": "Package description"
-    ,"author": "Author name"
-    ,"version": "1.0.0"
-    ,"package":{
+    "package":{
         "actions": [{
             "id": 1
             ,"controller": "index"
@@ -79,26 +64,15 @@ In this part we will add some elements, system settings and menus.
 ```
 ## Menus
 **Wrapper:** menus (array)
+
 ```json
 {
-    "name": "Package"
-    ,"lowCaseName": "package"
-    ,"description": "Package description"
-    ,"author": "Author name"
-    ,"version": "1.0.0"
-    ,"package":{
-        "actions": [{
-            "id": 1
-            ,"controller": "index"
-            ,"hasLayout": 1
-            ,"langTopics": "package:default"
-            ,"assets": ""
-        }]
-        ,"menus": []
+    "package":{
+        "menus": []
     }
 }
 ```
-### Available properties:
+#### Available properties:
 * **text** (required) - Menu text
 * **description** (optional, default: '') - Menu description
 * **action** (required, default: 1) - Action ID from this config
@@ -108,15 +82,10 @@ In this part we will add some elements, system settings and menus.
 * **params** (optional, default: '')
 * **handler** (optional, default: '')
 
-### Example
+#### Example
 ```json
 {
-    "name": "Package"
-    ,"lowCaseName": "package"
-    ,"description": "Package description"
-    ,"author": "Author name"
-    ,"version": "1.0.0"
-    ,"package":{
+    "package":{
         "actions": [{
             "id": 1
             ,"controller": "index"
@@ -133,6 +102,174 @@ In this part we will add some elements, system settings and menus.
             ,"menuIndex": 0
             ,"params": ""
             ,"handler": ""
+        }]
+    }
+}
+```
+
+## Elements
+In this section we create some elements. During the installation, all elements are created as static.
+**Wrapper:** elements
+```json
+{
+    "package":{
+        "elements": {}
+    }
+}
+```
+
+### Chunks
+
+**Wrapper:** chunks (array)
+```json
+{
+    "package":{
+        "elements": {
+            "chunks": []
+        }
+    }
+}
+```
+
+#### Available properties:
+* **name** (required) - Chunk's name
+* **file** (optional, default: strtolower($name$).chunk.tpl) - Chunk's filename with extension
+
+#### Example
+```json
+{
+    "package":{
+        "elements": {
+            "chunks": [{
+                "name": "PackageChunk"
+                ,"file": "packagechunk.chunk.tpl"
+            }]
+        }
+    }
+}
+```
+
+### Snippets
+
+**Wrapper:** snippets (array)
+```json
+{
+    "package":{
+        "elements": {
+            "snippets": []
+        }
+    }
+}
+```
+
+#### Available properties:
+* **name** (required) - Snippet's name
+* **file** (optional, default: strtolower($name$).snippet.php) - Snippet's filename with extension
+
+#### Example
+```json
+{
+    "package":{
+        "elements": {
+            "snippets": [{
+                "name": "PackageSnippet"
+                ,"file": "packagesnippet.snippet.php"
+            }]
+        }
+    }
+}
+```
+
+### Templates
+
+**Wrapper:** templates (array)
+```json
+{
+    "package":{
+        "elements": {
+            "templates": []
+        }
+    }
+}
+```
+
+#### Available properties:
+* **name** (required) - Template's name
+* **file** (optional, default: strtolower($name$).template.tpl) - Template's filename with extension
+
+#### Example
+```json
+{
+    "package":{
+        "elements": {
+            "templates": [{
+                "name": "PackageTemplate"
+                ,"file": "packagetemplate.template.tpl"
+            }]
+        }
+    }
+}
+```
+
+### Plugins
+
+**Wrapper:** plugins (array)
+```json
+{
+    "package":{
+        "elements": {
+            "plugins": []
+        }
+    }
+}
+```
+
+#### Available properties:
+* **name** (required) - Plugin's name
+* **file** (optional, default: strtolower($name$).plugin.php) - Plugin's filename with extension
+* **events** (required) - Array of events
+
+#### Example
+```json
+{
+    "package":{
+        "elements": {
+            "plugins": [{
+                "name": "PackagePlugin"
+                ,"file": "packageplugin.plugin.php"
+                ,"events": ["OnPageNotFound"]
+            }]
+        }
+    }
+}
+```
+
+## System settings
+Here you can specify all system settings that you need for your component. Note that all settings are automaticaly prefixed with lowCaseName (from General part) and settings core_path, assets_path and assets_url are created automatically.
+**Wrapper:** systemSettings (array)
+
+```json
+{
+    "package":{
+        "systemSettings": []
+    }
+}
+```
+#### Available properties:
+* **key** (required) - Setting's key
+* **type** (optional, default: textfield) - Setting's type, like textfield, textarea, combo-boolean, etc.
+* **area** (optional, default: default) - Setting's area
+* **value** (required) - Setting's value
+
+#### Example
+```json
+{
+    "package":{
+        "systemSettings": [{
+            "key": "test_key"
+            ,"type": "textfield"
+            ,"area": "default"
+            ,"value": "it works"
         }]
     }
 }
