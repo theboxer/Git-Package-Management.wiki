@@ -246,8 +246,46 @@ In this section we create some elements. During the installation, all elements a
 }
 ```
 
+### Template Variables
+
+**Wrapper:** tvs (array)
+```json
+{
+    "package":{
+        "elements": {
+            "tvs": []
+        }
+    }
+}
+```
+
+#### Available properties:
+* **caption** (required) - TV's caption
+* **name** (optional, default: strtolower($caption$)) - TV's name
+* **type** (optional, default: text) - TV's type
+* **description** (optional, default: null) - TV's description
+* **templates** (required) - Array of template names for which will be this TV allowed
+
+#### Example
+```json
+{
+    "package":{
+        "elements": {
+            "tvs": [{
+                "caption": "MyTV"
+                ,"name": "mytv"
+                ,"type": "text"
+                ,"description": "This is the best TV"
+                ,"templates": ["PackageTemplate"]
+            }]
+        }
+    }
+}
+```
+
 ## System settings
 Here you can specify all system settings that you need for your component. Note that all settings are automaticaly prefixed with lowCaseName (from General part) and settings core_path, assets_path and assets_url are created automatically.
+
 **Wrapper:** systemSettings (array)
 
 ```json
@@ -304,7 +342,7 @@ Define table's prefix and tables here
 # Extension package part
 Define extension package here. If you don't need to specify **serviceName** and **serviceClass**, but you need to register extension package, leave the **extensionPackage** object empty.
 
-**Wrapper:** database
+**Wrapper:** extensionPackage
 ```json
 {
     "extensionPackage":{}
@@ -369,6 +407,13 @@ Define extension package here. If you don't need to specify **serviceName** and 
                 "name": "PackageTemplate"
                 ,"file": "packagetemplate.template.tpl"
             }]
+            ,"tvs": [{
+                "caption": "MyTV"
+                ,"name": "mytv"
+                ,"type": "text"
+                ,"description": "This is the best TV"
+                ,"templates": ["PackageTemplate"]
+            }]
         }
         ,"systemSettings": [{
             "key": "test_key"
@@ -419,6 +464,10 @@ Define extension package here. If you don't need to specify **serviceName** and 
             ,"templates": [{
                 "name": "PackageTemplate"
             }]
+            ,"tvs": [{
+                 "caption": "MyTV"
+                 ,"templates": ["PackageTemplate"]
+             }]
         }
         ,"systemSettings": [{
             "key": "test_key"
