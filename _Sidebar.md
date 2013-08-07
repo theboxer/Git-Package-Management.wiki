@@ -10,6 +10,7 @@
             * [Snippets](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#snippets)
             * [Templates](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#templates)
             * [Plugins](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#plugins)
+            * [TVs](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#template-variables)
         * [System settings](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#system-settings)
     * [Database part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#database-part)
     * [Extension package part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#extension-package-part)
