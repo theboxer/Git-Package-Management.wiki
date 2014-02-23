@@ -328,6 +328,7 @@ Define table's prefix and tables here
 #### Available properties:
 * **prefix** (optional, default: modx_) - Prefix for tables
 * **tables** (required) - Array of object class names
+* **simpleObjects** (optional) - Array of simple objects that should be loaded
 
 #### Example
 ```json
@@ -335,6 +336,7 @@ Define table's prefix and tables here
     "database":{
         "tables": ["PackageItem"]
         ,"prefix": "modx_"
+        ,"simpleObjects": ["SimplePackageItem"]
     }
 }
 ```
@@ -425,6 +427,7 @@ Define extension package here. If you don't need to specify **serviceName** and 
     ,"database": {
         "tables": ["PackageItem"]
         ,"prefix": "modx_"
+        ,"simpleObjects": ["SimplePackageItem"]
     }
     ,"extensionPackage": {
         "serviceName": "package"
