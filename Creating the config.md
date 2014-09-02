@@ -77,7 +77,7 @@ In this part we will add some elements, system settings and menus.
 #### Available properties:
 * **text** (required) - Menu text
 * **description** (optional, default: '') - Menu description
-* **action** (required, default: 1) - Action ID from this config
+* **action** (required, default: 1) - Action ID from this config / Action name (can be used in MODX 2.3+)
 * **parent** (optional, default: components) - Parent menu
 * **icon** (optional, default: '')
 * **menuIndex** (optional, default: 0)
@@ -297,6 +297,7 @@ Here you can specify all system settings that you need for your component. Note 
 ```
 #### Available properties:
 * **key** (required) - Setting's key
+* **namespace** (optional, default: lowCaseName) - Setting's namespace (will be used only as a prefix for the key)
 * **type** (optional, default: textfield) - Setting's type, like textfield, textarea, combo-boolean, etc.
 * **area** (optional, default: default) - Setting's area
 * **value** (required) - Setting's value
