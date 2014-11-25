@@ -11,6 +11,7 @@
             * [Templates](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-templates)
             * [Plugins](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-plugins)
             * [TVs](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-template-variables)
+        * [Resources](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-resources)
         * [System settings](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-system-settings)
     * [Database part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-database-part)
     * [Extension package part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-extension-package-part)
