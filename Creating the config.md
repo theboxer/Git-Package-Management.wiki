@@ -283,6 +283,64 @@ In this section we create some elements. During the installation, all elements a
 }
 ```
 
+## Resources
+Here you can specify Resources that should be created. Note that this is only one way process, so all changes to those Resources from MODX Manager will be lost during package update process.
+
+**Wrapper:** resources (array)
+
+```json
+{
+    "package":{
+        "resources": []
+    }
+}
+```
+#### Available properties:
+* **pagetitle** (required) - Page title
+* **longtitle** (optional) - Long title
+* **description** (optional) - Description
+* **introtext** (optional) - Intro text
+* **alias** (optional) - Alias
+* **parent** (optional) - ID or Pagetitle of Resource that will be used as parent. Default: 0
+* **content** (optional) - Content of the Resource
+* **file** (optional) - path to the file that will be used as a content field
+* **suffix** (optional) - Suffix that will append to the alias, which will create filename that will be check if exists and used as content. Default: .html
+* **context_key** (optional) - Context that will be used for Resource. Default: web
+* **template** (optional) - Template name or 0
+* **class_key** (optional) - Class key of Resource. Default: modDocument
+* **content_type** (optional) - Name of the content type that will be used for Resource
+* **published** (optional) - 1/0 to set Resource published or not
+* **isfolder** (optional) - 1/0 to set Resource as folder
+* **richtext** (optional) - 1/0 to allow RichText editor
+* **menuindex** (optional) - Resoruce's menu index
+* **searchable** (optional) - 1/0 to set Resource searchable
+* **cacheable** (optional) - 1/0 to set Resource cacheable
+* **deleted** (optional) - 1/0 to set Resource as deleted. Default: 0
+* **menutitle** (optional) - Menu title. Default:
+* **hidemenu** (optional) - 1/0 to show Resource in menu
+* **hide_children_in_tree** (optional) - 1/0 to show Resource's children in tree. Default: 0
+* **show_in_tree** (optional) - 1/0 to show Resource in tree. Default: 1
+* **tvs** (optional) - Array of name & value pair, where name is TV's name and value is desired value. Also can be used file option, to provide value from file.
+* **others** (optional) - Array of name & value pair that will be sent to Resource's create & update processor
+* **setAsHome** (optional) - 1/0 to link this Resource with Resource that is set as site_start
+
+#### Example
+```json
+{
+    "package":{
+        "resources": [{
+            "pagetitle": "Test Resources"
+            ,"alias": "test-resources"
+            ,"content": "Test content"
+            ,"tvs": [{
+                "name": "test-tv",
+                "value": "Value for test TV"
+            }]
+        }]
+    }
+}
+```
+
 ## System settings
 Here you can specify all system settings that you need for your component. Note that all settings are automaticaly prefixed with lowCaseName (from General part) and settings core_path, assets_path and assets_url are created automatically.
 
@@ -418,6 +476,20 @@ Define extension package here. If you don't need to specify **serviceName** and 
                 ,"templates": ["PackageTemplate"]
             }]
         }
+        ,"resources": [{
+            "pagetitle": "Test Resources"
+            ,"alias": "test-resources"
+            ,"content": "Test content"
+            ,"parent": "Some Resource"
+            ,"tvs": [{
+                "name": "test-tv",
+                "value": "Value for test TV"
+            }]
+            ,"others": [{
+                "name": "tagger-1",
+                "value": "Tag #1, Tag #2"
+            }]
+        }]
         ,"systemSettings": [{
             "key": "test_key"
             ,"type": "textfield"
@@ -473,6 +545,15 @@ Define extension package here. If you don't need to specify **serviceName** and 
                  ,"templates": ["PackageTemplate"]
              }]
         }
+        ,"resources": [{
+            "pagetitle": "Test Resources"
+            ,"alias": "test-resources"
+            ,"content": "Test content"
+            ,"tvs": [{
+                "name": "test-tv",
+                "value": "Value for test TV"
+            }]
+        }]
         ,"systemSettings": [{
             "key": "test_key"
             ,"value": "it works"
