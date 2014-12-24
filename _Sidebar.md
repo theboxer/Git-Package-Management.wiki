@@ -15,5 +15,6 @@
         * [System settings](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-system-settings)
     * [Database part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-database-part)
     * [Extension package part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-extension-package-part)
+    * [Build part](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#build-part)
     * [Full config example](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-full-config-example)
     * [Minimal config example](https://github.com/TheBoxer/Git-Package-Management/wiki/Creating-the-config#wiki-minimal-config-example)
