@@ -136,6 +136,14 @@ In this section we create some elements. During the installation, all elements a
 #### Available properties:
 * **name** (required) - Chunk's name
 * **file** (optional, default: strtolower($name$).chunk.tpl) - Chunk's filename with extension
+* **properties** (optional) - An array of objects, where each object has those properties:
+ * **name** (required) - Name of the property
+ * **description** (optional) - Description of the property
+ * **type** (optional, default: textfield) - Type of property
+ * **options** (optional) - Property options
+ * **value** (optional) - Property default value
+ * **lexicon** (optional, default:strtolower($lowCaseName$):properties) - Lexicon topic for description
+ * **area** (optional) - Area of the property
 
 #### Example
 ```json
@@ -145,6 +153,10 @@ In this section we create some elements. During the installation, all elements a
             "chunks": [{
                 "name": "PackageChunk"
                 ,"file": "packagechunk.chunk.tpl"
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "testvalue"
+                }]
             }]
         }
     }
@@ -167,6 +179,14 @@ In this section we create some elements. During the installation, all elements a
 #### Available properties:
 * **name** (required) - Snippet's name
 * **file** (optional, default: strtolower($name$).snippet.php) - Snippet's filename with extension
+* **properties** (optional) - An array of objects, where each object has those properties:
+ * **name** (required) - Name of the property
+ * **description** (optional) - Description of the property
+ * **type** (optional, default: textfield) - Type of property
+ * **options** (optional) - Property options
+ * **value** (optional) - Property default value
+ * **lexicon** (optional, default:strtolower($lowCaseName$):properties) - Lexicon topic for description
+ * **area** (optional) - Area of the property
 
 #### Example
 ```json
@@ -176,6 +196,10 @@ In this section we create some elements. During the installation, all elements a
             "snippets": [{
                 "name": "PackageSnippet"
                 ,"file": "packagesnippet.snippet.php"
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "testvalue"
+                }]
             }]
         }
     }
@@ -198,6 +222,14 @@ In this section we create some elements. During the installation, all elements a
 #### Available properties:
 * **name** (required) - Template's name
 * **file** (optional, default: strtolower($name$).template.tpl) - Template's filename with extension
+* **properties** (optional) - An array of objects, where each object has those properties:
+ * **name** (required) - Name of the property
+ * **description** (optional) - Description of the property
+ * **type** (optional, default: textfield) - Type of property
+ * **options** (optional) - Property options
+ * **value** (optional) - Property default value
+ * **lexicon** (optional, default:strtolower($lowCaseName$):properties) - Lexicon topic for description
+ * **area** (optional) - Area of the property
 
 #### Example
 ```json
@@ -207,6 +239,10 @@ In this section we create some elements. During the installation, all elements a
             "templates": [{
                 "name": "PackageTemplate"
                 ,"file": "packagetemplate.template.tpl"
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "testvalue"
+                }]
             }]
         }
     }
@@ -230,6 +266,14 @@ In this section we create some elements. During the installation, all elements a
 * **name** (required) - Plugin's name
 * **file** (optional, default: strtolower($name$).plugin.php) - Plugin's filename with extension
 * **events** (required) - Array of events
+* **properties** (optional) - An array of objects, where each object has those properties:
+ * **name** (required) - Name of the property
+ * **description** (optional) - Description of the property
+ * **type** (optional, default: textfield) - Type of property
+ * **options** (optional) - Property options
+ * **value** (optional) - Property default value
+ * **lexicon** (optional, default:strtolower($lowCaseName$):properties) - Lexicon topic for description
+ * **area** (optional) - Area of the property
 
 #### Example
 ```json
@@ -240,6 +284,10 @@ In this section we create some elements. During the installation, all elements a
                 "name": "PackagePlugin"
                 ,"file": "packageplugin.plugin.php"
                 ,"events": ["OnPageNotFound"]
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "testvalue"
+                }]
             }]
         }
     }
@@ -265,6 +313,14 @@ In this section we create some elements. During the installation, all elements a
 * **type** (optional, default: text) - TV's type
 * **description** (optional, default: null) - TV's description
 * **templates** (required) - Array of template names for which will be this TV allowed
+* **properties** (optional) - An array of objects, where each object has those properties:
+ * **name** (required) - Name of the property
+ * **description** (optional) - Description of the property
+ * **type** (optional, default: textfield) - Type of property
+ * **options** (optional) - Property options
+ * **value** (optional) - Property default value
+ * **lexicon** (optional, default:strtolower($lowCaseName$):properties) - Lexicon topic for description
+ * **area** (optional) - Area of the property
 
 #### Example
 ```json
@@ -277,6 +333,10 @@ In this section we create some elements. During the installation, all elements a
                 ,"type": "text"
                 ,"description": "This is the best TV"
                 ,"templates": ["PackageTemplate"]
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "testvalue"
+                }]
             }]
         }
     }
