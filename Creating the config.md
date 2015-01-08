@@ -592,6 +592,15 @@ Define setup options here
             ,"snippets": [{
                 "name": "PackageSnippet"
                 ,"file": "packagesnippet.snippet.php"
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"desc": "package.packagesnippet.testproperty"
+                    ,"type": "textfield"
+                    ,"options": ""
+                    ,"value": "test value"
+                    ,"lexicon": "package:properties"    
+                    ,"area": ""
+                }]
             }]
             ,"chunks": [{
                 "name": "PackageChunk"
@@ -673,6 +682,10 @@ Define setup options here
             }]
             ,"snippets": [{
                 "name": "PackageSnippet"
+                ,"properties": [{
+                    "name": "testproperty"
+                    ,"value": "test value"
+                }]
             }]
             ,"chunks": [{
                 "name": "PackageChunk"
