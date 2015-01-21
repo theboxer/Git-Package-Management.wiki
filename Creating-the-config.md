@@ -4,6 +4,8 @@ In the **_build** folder create new file and name it **config.json** and open it
 
 All sections except the general are optional.
 
+If a section is not needed/used, remove it from the config.json.
+
 # General part
 Start with creating an empty JSON and add some general info about the component.
 #### Available properties:
@@ -659,6 +661,7 @@ Define setup options here
 ```
 
 # Minimal config example
+This config shows only required params for each section. If you don't need any section, remove it.
 ```json
 {
     "name": "Package"
