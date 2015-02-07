@@ -5,3 +5,7 @@ Open the MODX manager and go to the **System/Package Management** and search for
 Install the package.
 
 Go to the **System/System Settings**, filter by **GitPackageManagement** namespace and set value for **Packages directory** setting.
+
+**Folder that are required as writable:**
+- _build
+- core/components/{lowCaseName}/model/{lowCaseName}
